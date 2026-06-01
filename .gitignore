@@ -1,0 +1,17 @@
+# Build output
+target/
+
+# Runtime files
+uploads/
+*.log
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
